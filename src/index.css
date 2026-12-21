@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-500: #14b8a6;
+  --color-slate-900: #0f172a;
+  --color-slate-850: #162032;
+  --color-slate-800: #1e293b;
+  --color-slate-750: #283548;
+  --color-slate-700: #334155;
+}
+
+@layer utilities {
+  .custom-scrollbar {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+  }
+}
+
+/* Override mobile portrait grid stacking when device is physically in mobile landscape */
+.mobile-landscape-active .landscape-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mobile-landscape-active .landscape-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mobile-landscape-active .landscape-grid-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.mobile-landscape-active .landscape-grid-7 {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.mobile-landscape-active .landscape-span-1 {
+  grid-column: span 1 / span 1;
+}
+
+.mobile-landscape-active .landscape-row {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+body {
+  @apply antialiased;
+}
+
