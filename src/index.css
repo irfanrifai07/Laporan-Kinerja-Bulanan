@@ -60,6 +60,13 @@
   justify-content: space-between;
 }
 
+@layer base {
+  table th:not(:last-child),
+  table td:not(:last-child) {
+    border-right: 1px solid rgb(51 65 85 / 0.85);
+  }
+}
+
 body {
   @apply antialiased;
 }
